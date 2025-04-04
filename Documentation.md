@@ -10,4 +10,4 @@ However, after discussions with our supervisor and among ourselves, we agreed th
 ![image](https://github.com/user-attachments/assets/5fe277e3-1a47-4c11-af4d-bc3162b5dc26)
 
 # Domain model
-INSERT HERE
+![image](https://github.com/user-attachments/assets/8044bd97-7df4-44e6-8019-49590d9b52fc)
