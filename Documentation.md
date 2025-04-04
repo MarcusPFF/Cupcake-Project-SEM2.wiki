@@ -2,7 +2,7 @@ Welcome to the Cupcake-Project-SEM2 wiki!
 
 Here you can learn about our ER Diagram and our Domain model and SQL inserts for the DB
 
-#SQL INSERTS
+# SQL INSERTS
 Remember to insert this the sql query (src/main/resources/sql/sqlquery) in your database after cloning. Also run the insert to get the right data (src/main/resources/sql/inserts)
 
 # ER Diagram
